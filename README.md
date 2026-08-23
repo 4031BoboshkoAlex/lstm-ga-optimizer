@@ -26,4 +26,12 @@
 - Release_model.ipynb — генетический алгоритм, обучение бэггинг-ансамбля, автоэнкодер + fine-tuning
 - models/ — сохранённые ансамбли
 # Технологии
-Python, TensorFlow / Keras, DEAP, scikit-learn, pandas, NumPy, seaborn, matplotlib
+Python, TensorFlow / Keras, DEAP, scikit-learn, pandas, NumPy, seaborn, matplotlib, Jupyter Notebook
+
+---
+
+### Лицензия
+
+MIT License
+
+---
